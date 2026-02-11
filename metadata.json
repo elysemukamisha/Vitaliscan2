@@ -1,0 +1,7 @@
+{
+  "name": "Vitalscan ai",
+  "description": "Interactive medical dashboard with biometric scanning and Gemini Live AI integration for real-time health analysis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
